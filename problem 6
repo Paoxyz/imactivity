@@ -1,0 +1,44 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ITEM Entity" id="item-entity">
+    <mxGraphModel dx="1150" dy="740" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- ITEM Entity -->
+        <mxCell id="2" value="ITEM" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="120" width="120" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- Attributes -->
+        <mxCell id="3" value="ItemID (PK)" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="100" y="50" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="ItemName" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="100" y="120" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="Description" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="100" y="190" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="UnitPrice" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="520" y="60" width="120" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="QuantityOnHand" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="520" y="130" width="140" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="CategoryID (FK)" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="520" y="200" width="140" height="40" as="geometry"/>
+        </mxCell>
+        
+        <!-- Connections -->
+        <mxCell id="9" edge="1" parent="1" source="2" target="3" style="endArrow=none;strokeColor=#000000;"/>
+        <mxCell id="10" edge="1" parent="1" source="2" target="4" style="endArrow=none;strokeColor=#000000;"/>
+        <mxCell id="11" edge="1" parent="1" source="2" target="5" style="endArrow=none;strokeColor=#000000;"/>
+        <mxCell id="12" edge="1" parent="1" source="2" target="6" style="endArrow=none;strokeColor=#000000;"/>
+        <mxCell id="13" edge="1" parent="1" source="2" target="7" style="endArrow=none;strokeColor=#000000;"/>
+        <mxCell id="14" edge="1" parent="1" source="2" target="8" style="endArrow=none;strokeColor=#000000;"/>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
